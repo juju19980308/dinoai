@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DINO百科520</title>
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<header class="hero">
+  <img class="hero-mike" src="characters/mike/assets/pose-happy.png" alt="米克">
+  <div class="hero-txt">
+    <h1>DINO百科520</h1>
+    <p id="heroLine">嗨！我是米克。三、二、一，出發探索！</p>
+  </div>
+  <button id="gradeBtn" class="grade-btn" title="換年級"></button>
+</header>
+
+<section id="fossilBar" class="fossil-bar"></section>
+
+<nav id="gradeTabs" class="grade-tabs"></nav>
+
+<div class="tools">
+  <input id="q" type="search" placeholder="🔍 找主題，例如：化石、颱風、存錢">
+  <label class="chk"><input type="checkbox" id="onlyReady"> 只看可以上課的</label>
+</div>
+<nav id="fieldChips" class="chips"></nav>
+
+<main id="list"></main>
+<p id="empty" class="empty" hidden>找不到符合的主題</p>
+
+<div id="gradePick" class="modal" hidden>
+  <div class="modal-card">
+    <img src="characters/mike/assets/pose-front.png" alt="" class="pick-mike">
+    <h2>你現在幾年級？</h2>
+    <p class="muted">選好之後，首頁會先出現你這個年級的課。之後可以隨時換。</p>
+    <div id="gradeOpts" class="grade-opts"></div>
+  </div>
+</div>
+
+<div id="atlas" class="modal" hidden>
+  <div class="modal-card wide">
+    <button class="x" onclick="document.getElementById('atlas').hidden=true">✕</button>
+    <h2>🦴 化石與恐龍圖鑑</h2>
+    <p class="muted">完成一課（看完影片＋闖關測驗過關）得到 1 塊化石，放進那一課年級的圖鑑。第一隻恐龍只要 3 塊，之後每 5 塊拼成一隻。</p>
+    <div id="atlasBody"></div>
+  </div>
+</div>
+
+<footer class="foot">DINO百科520　｜　共 <span id="nTopics">0</span> 個主題，已上架 <span id="nReady">0</span> 課</footer>
+<script src="js/lang.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

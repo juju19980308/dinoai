@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DINO Encyclopedia 520</title>
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<header class="hero">
+  <img class="hero-mike" src="characters/mike/assets/pose-happy.png" alt="Mike">
+  <div class="hero-txt">
+    <h1>DINO Encyclopedia 520</h1>
+    <p id="heroLine">Hi! I'm Mike. Three, two, one, let's go explore!</p>
+  </div>
+  <button id="gradeBtn" class="grade-btn" title="Change grade"></button>
+</header>
+
+<section id="fossilBar" class="fossil-bar"></section>
+
+<nav id="gradeTabs" class="grade-tabs"></nav>
+
+<div class="tools">
+  <input id="q" type="search" placeholder="🔍 Search, e.g. fossil">
+  <label class="chk"><input type="checkbox" id="onlyReady"> Ready lessons only</label>
+</div>
+<nav id="fieldChips" class="chips"></nav>
+
+<main id="list"></main>
+<p id="empty" class="empty" hidden>No matching lessons</p>
+
+<div id="gradePick" class="modal" hidden>
+  <div class="modal-card">
+    <img src="characters/mike/assets/pose-front.png" alt="" class="pick-mike">
+    <h2>What grade are you in?</h2>
+    <p class="muted">We'll show lessons for your grade first. You can change it anytime.</p>
+    <div id="gradeOpts" class="grade-opts"></div>
+  </div>
+</div>
+
+<div id="atlas" class="modal" hidden>
+  <div class="modal-card wide">
+    <button class="x" onclick="document.getElementById('atlas').hidden=true">✕</button>
+    <h2>🦴 Fossil & Dinosaur Album</h2>
+    <p class="muted">Finish a lesson (watch the video + pass the challenge) to get 1 fossil for that grade's album. Your first dinosaur needs 3 fossils, then every 5 fossils build another one.</p>
+    <div id="atlasBody"></div>
+  </div>
+</div>
+
+<footer class="foot">DINO Encyclopedia 520　|　<span id="nReady">0</span> lessons ready<span id="nTopics" hidden>0</span></footer>
+<script src="js/lang.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

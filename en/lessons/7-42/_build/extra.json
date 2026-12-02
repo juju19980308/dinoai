@@ -1,0 +1,837 @@
+{
+ "AR": {
+  "bg_museum": [
+   1600,
+   900
+  ],
+  "bg_river": [
+   1600,
+   900
+  ],
+  "bg_ground": [
+   1600,
+   900
+  ],
+  "bg_sea": [
+   1600,
+   900
+  ],
+  "bg_hill": [
+   1600,
+   900
+  ],
+  "bg_review": [
+   1600,
+   900
+  ],
+  "bone": [
+   900,
+   401
+  ],
+  "fossil_bone": [
+   900,
+   390
+  ],
+  "bone_big": [
+   900,
+   385
+  ],
+  "fossil_big": [
+   900,
+   398
+  ],
+  "tooth": [
+   428,
+   900
+  ],
+  "dino_live": [
+   900,
+   593
+  ],
+  "dino_rest": [
+   900,
+   376
+  ],
+  "bones_pile": [
+   900,
+   487
+  ],
+  "skel_fossil": [
+   900,
+   542
+  ],
+  "dino_skel": [
+   900,
+   600
+  ],
+  "cake": [
+   900,
+   675
+  ],
+  "strata": [
+   900,
+   708
+  ],
+  "mud_cover": [
+   900,
+   485
+  ],
+  "sand": [
+   900,
+   541
+  ],
+  "rock": [
+   900,
+   653
+  ],
+  "sugar_cup": [
+   751,
+   900
+  ],
+  "sugar_cup2": [
+   742,
+   900
+  ],
+  "drop": [
+   579,
+   900
+  ],
+  "trilobite": [
+   537,
+   900
+  ],
+  "trilobite_fossil": [
+   775,
+   900
+  ],
+  "shell_fossil": [
+   900,
+   783
+  ],
+  "footprint_fossil": [
+   900,
+   764
+  ],
+  "dino_egg": [
+   900,
+   668
+  ],
+  "brush": [
+   900,
+   260
+  ],
+  "magnifier": [
+   220,
+   220
+  ],
+  "hourglass": [
+   523,
+   900
+  ],
+  "fish": [
+   900,
+   434
+  ],
+  "jellyfish": [
+   624,
+   900
+  ],
+  "sea_icon": [
+   900,
+   900
+  ],
+  "scientist": [
+   598,
+   900
+  ],
+  "dig": [
+   900,
+   611
+  ],
+  "fossil_piece": [
+   900,
+   892
+  ],
+  "strata_soft": [
+   1600,
+   640
+  ],
+  "strata_rock": [
+   1600,
+   640
+  ],
+  "mike_front": [
+   609,
+   900
+  ],
+  "mike_happy": [
+   727,
+   900
+  ],
+  "mike_think": [
+   585,
+   900
+  ],
+  "mike_tq": [
+   717,
+   900
+  ],
+  "mike_side": [
+   225,
+   266
+  ],
+  "mike_back": [
+   183,
+   263
+  ]
+ },
+ "ZH_CARD_GROUPS": [
+  "化石和恐龍",
+  "化石怎麼形成",
+  "海裡的三葉蟲",
+  "找到化石"
+ ],
+ "ZH_CARDS": [
+  {
+   "g": 0,
+   "w": "化石",
+   "img": "fossil_big",
+   "d": "很久以前的生物，留在石頭裡的樣子或痕跡。",
+   "ex": "石頭成分留下來，骨頭就變成化石！"
+  },
+  {
+   "g": 0,
+   "w": "恐龍",
+   "img": "dino_live",
+   "d": "很久很久以前住在陸地上的動物。",
+   "ex": "很久很久以前，有一隻恐龍。"
+  },
+  {
+   "g": 0,
+   "w": "骨頭",
+   "img": "bone",
+   "d": "身體裡面硬硬的部分。",
+   "ex": "硬硬的骨頭和牙齒留了下來。"
+  },
+  {
+   "g": 0,
+   "w": "牙齒",
+   "img": "tooth",
+   "d": "嘴巴裡硬硬的、用來咬東西的部分。",
+   "ex": "硬硬的骨頭和牙齒留了下來。"
+  },
+  {
+   "g": 0,
+   "w": "博物館",
+   "img": "dino_skel",
+   "d": "可以看到化石和很多寶貝的地方。",
+   "ex": "博物館裡有好大的恐龍骨頭。"
+  },
+  {
+   "g": 1,
+   "w": "泥巴",
+   "img": "mud_cover",
+   "d": "溼溼軟軟的土。",
+   "ex": "河水帶來好多泥巴和沙子。"
+  },
+  {
+   "g": 1,
+   "w": "沙子",
+   "img": "sand",
+   "d": "一粒一粒、很小的石頭顆粒。",
+   "ex": "河水帶來好多泥巴和沙子。"
+  },
+  {
+   "g": 1,
+   "w": "蓋住",
+   "img": "mud_cover",
+   "d": "把東西整個遮起來。",
+   "ex": "泥沙像棉被，把骨頭蓋住。"
+  },
+  {
+   "g": 1,
+   "w": "一層一層",
+   "img": "cake",
+   "d": "一片疊在一片上面，像千層蛋糕。",
+   "ex": "一層一層，像千層蛋糕。"
+  },
+  {
+   "g": 1,
+   "w": "壓",
+   "img": "strata",
+   "d": "用重重的力量往下推。",
+   "ex": "上面越來越重，壓著下面。"
+  },
+  {
+   "g": 1,
+   "w": "石頭",
+   "img": "rock",
+   "d": "硬硬的、沒有生命的東西。",
+   "ex": "下面的泥沙，慢慢變成硬硬的石頭。"
+  },
+  {
+   "g": 1,
+   "w": "溶",
+   "img": "sugar_cup2",
+   "d": "東西放進水裡，散開看不見了。",
+   "ex": "就像糖溶在水裡，看不見一樣。"
+  },
+  {
+   "g": 1,
+   "w": "洞洞",
+   "img": "bone_big",
+   "d": "東西上面空空的小地方。",
+   "ex": "水流進骨頭裡的小小洞洞。"
+  },
+  {
+   "g": 2,
+   "w": "三葉蟲",
+   "img": "trilobite",
+   "d": "很久以前住在大海裡、身體分成三長條的動物。",
+   "ex": "身體分成三長條，叫三葉蟲。"
+  },
+  {
+   "g": 2,
+   "w": "大海",
+   "img": "sea_icon",
+   "d": "很大很大的鹹水。",
+   "ex": "三葉蟲住在很久以前的大海裡。"
+  },
+  {
+   "g": 2,
+   "w": "硬殼",
+   "img": "trilobite_fossil",
+   "d": "包在身體外面、硬硬的保護殼。",
+   "ex": "硬殼被海底泥沙蓋住，變成化石。"
+  },
+  {
+   "g": 3,
+   "w": "腳印",
+   "img": "footprint_fossil",
+   "d": "腳踩過留下的印子。",
+   "ex": "腳印和恐龍蛋，也能變成化石。"
+  },
+  {
+   "g": 3,
+   "w": "恐龍蛋",
+   "img": "dino_egg",
+   "d": "恐龍寶寶出生前住的蛋。",
+   "ex": "腳印和恐龍蛋，也能變成化石。"
+  },
+  {
+   "g": 3,
+   "w": "小刷子",
+   "img": "brush",
+   "d": "有很多細毛、可以輕輕刷東西的工具。",
+   "ex": "科學家用小刷子，輕輕刷乾淨。"
+  },
+  {
+   "g": 3,
+   "w": "科學家",
+   "img": "scientist",
+   "d": "用觀察和實驗找答案的人。",
+   "ex": "科學家用小刷子，輕輕刷乾淨。"
+  }
+ ],
+ "G_PAIRS": [
+  [
+   "bone",
+   "骨頭",
+   "bone",
+   "硬硬的，容易留下來",
+   "Hard, so it stays"
+  ],
+  [
+   "tooth",
+   "牙齒",
+   "tooth",
+   "恐龍的牙齒也會變化石",
+   "Teeth can become fossils"
+  ],
+  [
+   "fossil_big",
+   "化石",
+   "fossil",
+   "骨頭變成石頭了",
+   "A bone turned to stone"
+  ],
+  [
+   "mud_cover",
+   "泥沙棉被",
+   "mud blanket",
+   "很快蓋住骨頭",
+   "Covers the bones quickly"
+  ],
+  [
+   "cake",
+   "千層蛋糕",
+   "layer cake",
+   "像一層一層的泥沙",
+   "Like layers of mud"
+  ],
+  [
+   "strata",
+   "一層一層",
+   "layers",
+   "下面慢慢變石頭",
+   "The bottom turns to rock"
+  ],
+  [
+   "sugar_cup2",
+   "糖溶在水裡",
+   "sugar in water",
+   "溶了就看不見",
+   "You can't see it"
+  ],
+  [
+   "trilobite",
+   "三葉蟲",
+   "trilobite",
+   "身體分成三長條",
+   "Three long parts"
+  ],
+  [
+   "trilobite_fossil",
+   "三葉蟲化石",
+   "trilobite fossil",
+   "比恐龍還要早",
+   "Older than dinosaurs"
+  ],
+  [
+   "footprint_fossil",
+   "腳印化石",
+   "footprint fossil",
+   "腳印也能變化石",
+   "Footprints can be fossils"
+  ],
+  [
+   "dino_egg",
+   "恐龍蛋化石",
+   "egg fossil",
+   "蛋也能變化石",
+   "Eggs can be fossils"
+  ],
+  [
+   "brush",
+   "小刷子",
+   "brush",
+   "輕輕刷乾淨",
+   "Clean it gently"
+  ],
+  [
+   "dino_skel",
+   "博物館",
+   "museum",
+   "去這裡看化石",
+   "See fossils here"
+  ],
+  [
+   "dig",
+   "化石露出來",
+   "fossil shows up",
+   "風雨把石頭磨掉",
+   "Wind and rain wear rock away"
+  ]
+ ],
+ "GROW": [
+  "bone",
+  "tooth",
+  "trilobite",
+  "fossil_big",
+  "footprint_fossil",
+  "dino_egg",
+  "trilobite_fossil",
+  "shell_fossil",
+  "brush",
+  "dino_skel"
+ ],
+ "GAME_TAB": [
+  "🎮 化石翻翻配對",
+  "🎮 Fossil Match-Up"
+ ],
+ "QUIZ_NAME": [
+  "🏆 化石闖關測驗",
+  "🏆 Fossil Challenge"
+ ],
+ "QUIZ_INTRO": [
+  "每答對一題，就收集一張化石貼紙。",
+  "Get one fossil sticker for each correct answer.",
+  "每答對一題，就收集一張化石貼紙。"
+ ],
+ "KW_ZH": [
+  "化石",
+  "恐龍",
+  "三葉蟲",
+  "骨頭",
+  "牙齒",
+  "泥沙",
+  "泥巴",
+  "沙子",
+  "石頭成分",
+  "石頭",
+  "一層一層",
+  "千層蛋糕",
+  "腳印",
+  "恐龍蛋",
+  "小刷子",
+  "博物館",
+  "硬殼"
+ ],
+ "KW_EN": [
+  "fossil",
+  "fossils",
+  "dinosaur",
+  "dinosaurs",
+  "bones",
+  "bone",
+  "teeth",
+  "mud",
+  "sand",
+  "rock",
+  "layer",
+  "trilobites",
+  "trilobite",
+  "footprints",
+  "eggs",
+  "brushes",
+  "museum",
+  "shells"
+ ],
+ "APP_TITLE_ZH": "化石形成記",
+ "APP_TITLE_EN": "How Fossils Form",
+ "HOME_SUB_ZH": "跟著米克，看看恐龍骨頭和三葉蟲怎麼變成石頭！",
+ "LESSON_ID": "fossil_formation_7_42_v1",
+ "QZ_EN": [
+  {
+   "q": "Which part of a dinosaur is most likely to become a fossil?",
+   "o": [
+    "Bones and teeth",
+    "Soft flesh",
+    "The color of its skin",
+    "Its roar"
+   ],
+   "a": 0,
+   "e": "Hard bones and teeth don't break down easily, so they are more likely to stay and become fossils.",
+   "tp": "The Hard Parts Stay",
+   "img": "bone"
+  },
+  {
+   "q": "After a dinosaur dies, what happens to its soft flesh?",
+   "o": [
+    "It slowly goes away",
+    "It gets bigger",
+    "It turns into teeth",
+    "It runs away"
+   ],
+   "a": 0,
+   "e": "The soft flesh slowly goes away. Only the hard bones and teeth stay.",
+   "tp": "The Hard Parts Stay",
+   "img": "bones_pile"
+  },
+  {
+   "q": "Why must the bones be covered by mud and sand quickly?",
+   "o": [
+    "So they don't get damaged",
+    "So they can grow",
+    "So they get soft",
+    "So they get hot"
+   ],
+   "a": 0,
+   "e": "Mud and sand cover the bones quickly like a blanket, so the bones don't get damaged.",
+   "tp": "A Blanket of Mud",
+   "img": "mud_cover"
+  },
+  {
+   "q": "Mud and sand pile up layer upon layer. What does it look like?",
+   "o": [
+    "A layer cake",
+    "A balloon",
+    "A glass of juice",
+    "A rainbow"
+   ],
+   "a": 0,
+   "e": "Year after year, more mud and sand pile up, layer upon layer, just like a layer cake.",
+   "tp": "Layer upon Layer",
+   "img": "cake"
+  },
+  {
+   "q": "The mud and sand at the bottom get pressed for a long time. What do they become?",
+   "o": [
+    "Hard rock",
+    "Clear water",
+    "White clouds",
+    "Soft cotton"
+   ],
+   "a": 0,
+   "e": "The top gets heavier and presses down, and the mud and sand at the bottom slowly turn into hard rock.",
+   "tp": "Layer upon Layer",
+   "img": "strata"
+  },
+  {
+   "q": "How long does it take for a fossil to form?",
+   "o": [
+    "A very, very long time",
+    "One night",
+    "One week",
+    "One class"
+   ],
+   "a": 0,
+   "e": "A fossil takes a very, very long time to form, much longer than your grandparents have been alive.",
+   "tp": "Layer upon Layer",
+   "img": "hourglass"
+  },
+  {
+   "q": "Water flows into the tiny holes in the bone. What does it leave behind?",
+   "o": [
+    "Rock materials",
+    "Candy",
+    "Air",
+    "Leaves"
+   ],
+   "a": 0,
+   "e": "Underground water carries invisible rock materials into the tiny holes in the bone, and the bone becomes a fossil.",
+   "tp": "Bones Turn to Stone",
+   "img": "fossil_big"
+  },
+  {
+   "q": "Where did trilobites live?",
+   "o": [
+    "In the sea long ago",
+    "In forest trees",
+    "In desert sand",
+    "In the clouds"
+   ],
+   "a": 0,
+   "e": "Trilobites lived in the sea a long, long time ago.",
+   "tp": "Trilobites in the Sea",
+   "img": "trilobite"
+  },
+  {
+   "q": "Trilobites or dinosaurs: which came first?",
+   "o": [
+    "Trilobites",
+    "Dinosaurs",
+    "Both at the same time",
+    "Neither ever lived"
+   ],
+   "a": 0,
+   "e": "Trilobites appeared even earlier than dinosaurs!",
+   "tp": "Trilobites in the Sea",
+   "img": "trilobite"
+  },
+  {
+   "q": "Why is it called a \"trilobite\"?",
+   "o": [
+    "Its body has three long parts",
+    "It has three leaves",
+    "It has three legs",
+    "It eats three leaves"
+   ],
+   "a": 0,
+   "e": "From head to tail, a trilobite's body is split into three long parts. \"Tri\" means three!",
+   "tp": "Trilobites in the Sea",
+   "img": "trilobite"
+  },
+  {
+   "q": "Why does a fossil buried in rock come out?",
+   "o": [
+    "Wind and rain wear away the rock",
+    "The fossil grows out by itself",
+    "The fossil crawls out",
+    "A dinosaur digs it out"
+   ],
+   "a": 0,
+   "e": "Much later, wind and rain slowly wear away the rock on the outside, and the fossil shows up.",
+   "tp": "We Found a Fossil!",
+   "img": "dig"
+  },
+  {
+   "q": "What do scientists use to clean fossils?",
+   "o": [
+    "Small brushes",
+    "A big hammer",
+    "A hair dryer",
+    "A washing machine"
+   ],
+   "a": 0,
+   "e": "Fossils are precious, so scientists clean them gently with small brushes.",
+   "tp": "We Found a Fossil!",
+   "img": "brush"
+  },
+  {
+   "q": "Besides bones, which one can also become a fossil?",
+   "o": [
+    "Dinosaur footprints",
+    "A dinosaur's roar",
+    "A dinosaur's shadow",
+    "A dinosaur's dream"
+   ],
+   "a": 0,
+   "e": "Footprints and dinosaur eggs can become fossils too.",
+   "tp": "We Found a Fossil!",
+   "img": "footprint_fossil"
+  },
+  {
+   "q": "A little fish dies and is quickly covered by mud at the bottom of a river. What might happen?",
+   "o": [
+    "It might become a fossil",
+    "It turns to stone right away",
+    "It comes back to life",
+    "It flies into the sky"
+   ],
+   "a": 0,
+   "e": "If it is covered quickly, it might become a fossil. But it takes a very, very long time.",
+   "tp": "A Blanket of Mud",
+   "img": "fish"
+  },
+  {
+   "q": "A bone lies on the grass and is never covered. What will most likely happen?",
+   "o": [
+    "It breaks down and disappears",
+    "It quickly becomes a fossil",
+    "It turns into a dinosaur egg",
+    "It keeps growing"
+   ],
+   "a": 0,
+   "e": "Bones that are not covered often break down and disappear, so they rarely become fossils.",
+   "tp": "A Blanket of Mud",
+   "img": "bone"
+  },
+  {
+   "q": "A jellyfish has a soft body. Is it easy for it to become a fossil?",
+   "o": [
+    "Not easy at all",
+    "Very easy",
+    "It always becomes a fossil",
+    "Easier than a bone"
+   ],
+   "a": 0,
+   "e": "Soft bodies break down easily, so jellyfish rarely become fossils.",
+   "tp": "The Hard Parts Stay",
+   "img": "jellyfish"
+  },
+  {
+   "q": "Footprints on the beach are often washed away by waves. How could dinosaur footprints stay?",
+   "o": [
+    "They were quickly covered by mud and turned to stone",
+    "Dinosaurs were so heavy that footprints never disappear",
+    "Someone drew them",
+    "Dinosaurs glued them down"
+   ],
+   "a": 0,
+   "e": "Footprints must also be covered by mud quickly and slowly turn to stone to become fossils.",
+   "tp": "We Found a Fossil!",
+   "img": "footprint_fossil"
+  },
+  {
+   "q": "Amy wants to see a trilobite. Where can she go?",
+   "o": [
+    "A museum, to see trilobite fossils",
+    "The beach, to catch a live one",
+    "A pet shop, to buy one",
+    "Up a tree in the park"
+   ],
+   "a": 0,
+   "e": "There are no living trilobites anymore. You can see their fossils in a museum.",
+   "tp": "Trilobites in the Sea",
+   "img": "trilobite_fossil"
+  },
+  {
+   "q": "While hiking, you see something like a fossil in a rock. What should you do?",
+   "o": [
+    "Tell a grown-up and ask an expert",
+    "Smash the rock open",
+    "Throw it into a river",
+    "Hide it and tell no one"
+   ],
+   "a": 0,
+   "e": "Fossils are precious. Tell a grown-up and ask a museum or an expert to take a look.",
+   "tp": "We Found a Fossil!",
+   "img": "dig"
+  },
+  {
+   "q": "Which order shows how a fossil forms?",
+   "o": [
+    "Bones stay → covered by mud → turn to stone",
+    "Turn to stone → bones stay → covered by mud",
+    "Covered by mud → turn to stone → bones stay",
+    "Turn to stone → covered by mud → bones stay"
+   ],
+   "a": 0,
+   "e": "First the hard bones stay, then mud covers them quickly, and at last they slowly turn to stone.",
+   "tp": "Review: How Fossils Form",
+   "img": "strata"
+  }
+ ],
+ "DEF_ZH": {
+  "fossil": "很久以前的生物，留在石頭裡的樣子或痕跡。",
+  "dinosaur": "很久很久以前住在陸地上的動物。",
+  "bone": "身體裡面硬硬的部分。",
+  "tooth": "嘴巴裡硬硬的、用來咬東西的部分。",
+  "museum": "可以看到化石和很多寶貝的地方。",
+  "mud": "溼溼軟軟的土。",
+  "sand": "一粒一粒、很小的石頭顆粒。",
+  "cover": "把東西整個遮起來。",
+  "layer": "一片疊在一片上面，像千層蛋糕。",
+  "press": "用重重的力量往下推。",
+  "rock": "硬硬的、沒有生命的東西。",
+  "dissolve": "東西放進水裡，散開看不見了。",
+  "hole": "東西上面空空的小地方。",
+  "trilobite": "很久以前住在大海裡、身體分成三長條的動物。",
+  "sea": "很大很大的鹹水。",
+  "shell": "包在身體外面、硬硬的保護殼。",
+  "footprint": "腳踩過留下的印子。",
+  "egg": "恐龍寶寶出生前住的蛋。",
+  "brush": "有很多細毛、可以輕輕刷東西的工具。",
+  "scientist": "用觀察和實驗找答案的人。"
+ },
+ "IMG_FILES": {
+  "bg_museum": "_build/img/bg_museum.webp",
+  "bg_river": "_build/img/bg_river.webp",
+  "bg_ground": "_build/img/bg_ground.webp",
+  "bg_sea": "_build/img/bg_sea.webp",
+  "bg_hill": "_build/img/bg_hill.webp",
+  "bg_review": "_build/img/bg_review.webp",
+  "bone": "_build/img/bone.webp",
+  "fossil_bone": "_build/img/fossil_bone.webp",
+  "bone_big": "_build/img/bone_big.webp",
+  "fossil_big": "_build/img/fossil_big.webp",
+  "tooth": "_build/img/tooth.webp",
+  "dino_live": "_build/img/dino_live.webp",
+  "dino_rest": "_build/img/dino_rest.webp",
+  "bones_pile": "_build/img/bones_pile.webp",
+  "skel_fossil": "_build/img/skel_fossil.webp",
+  "dino_skel": "_build/img/dino_skel.webp",
+  "cake": "_build/img/cake.webp",
+  "strata": "_build/img/strata.webp",
+  "mud_cover": "_build/img/mud_cover.webp",
+  "sand": "_build/img/sand.webp",
+  "rock": "_build/img/rock.webp",
+  "sugar_cup": "_build/img/sugar_cup.webp",
+  "sugar_cup2": "_build/img/sugar_cup2.webp",
+  "drop": "_build/img/drop.webp",
+  "trilobite": "_build/img/trilobite.webp",
+  "trilobite_fossil": "_build/img/trilobite_fossil.webp",
+  "shell_fossil": "_build/img/shell_fossil.webp",
+  "footprint_fossil": "_build/img/footprint_fossil.webp",
+  "dino_egg": "_build/img/dino_egg.webp",
+  "brush": "_build/img/brush.webp",
+  "magnifier": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjAgMjIwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjIyMCI+PGxpbmUgeDE9IjE0MCIgeTE9IjE0MCIgeDI9IjIwNSIgeTI9IjIwNSIgc3Ryb2tlPSIjNmI0YTJiIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI5MCIgY3k9IjkwIiByPSI3MCIgZmlsbD0iI2U4ZjZmZiIgZmlsbC1vcGFjaXR5PSIuNiIgc3Ryb2tlPSIjNWU2NDZiIiBzdHJva2Utd2lkdGg9IjE0Ii8+PC9zdmc+",
+  "hourglass": "_build/img/hourglass.webp",
+  "fish": "_build/img/fish.webp",
+  "jellyfish": "_build/img/jellyfish.webp",
+  "sea_icon": "_build/img/sea_icon.webp",
+  "scientist": "_build/img/scientist.webp",
+  "dig": "_build/img/dig.webp",
+  "fossil_piece": "_build/img/fossil_piece.webp",
+  "strata_soft": "_build/img/strata_soft.webp",
+  "strata_rock": "_build/img/strata_rock.webp",
+  "mike_front": "_build/img/mike_front.webp",
+  "mike_happy": "_build/img/mike_happy.webp",
+  "mike_think": "_build/img/mike_think.webp",
+  "mike_tq": "_build/img/mike_tq.webp",
+  "mike_side": "_build/img/mike_side.png",
+  "mike_back": "_build/img/mike_back.png"
+ },
+ "HOME_SUB_EN": "Join Mike and find out how dinosaur bones and trilobites turn into stone!"
+}

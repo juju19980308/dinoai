@@ -1,0 +1,321 @@
+{
+ "id": "mike",
+ "version": "0.1.0",
+ "name": {
+  "zh": "米克",
+  "en": "Mike"
+ },
+ "species": "小盗龙（Microraptor）",
+ "role": "聪明的科学侦探、知识探索伙伴",
+ "palette": {
+  "obsidian": "#1F2A44",
+  "yellow": "#FFC93C",
+  "cyan": "#3DD6D0"
+ },
+ "catchphrase": "三、二、一，出发探索！",
+ "referenceHeightPx": 265,
+ "poses": {
+  "front": {
+   "src": "assets/pose-front.png",
+   "w": 192,
+   "h": 265,
+   "facing": "center",
+   "label": "正面站立",
+   "placeholder": false
+  },
+  "threequarter": {
+   "src": "assets/pose-threequarter.png",
+   "w": 224,
+   "h": 263,
+   "facing": "left",
+   "label": "斜侧面",
+   "placeholder": false
+  },
+  "side": {
+   "src": "assets/pose-side.png",
+   "w": 225,
+   "h": 266,
+   "facing": "left",
+   "label": "侧面（可见平板）",
+   "placeholder": false
+  },
+  "back": {
+   "src": "assets/pose-back.png",
+   "w": 183,
+   "h": 263,
+   "facing": "center",
+   "label": "背面（转身看黑板）",
+   "placeholder": false
+  },
+  "happy": {
+   "src": "assets/pose-happy.png",
+   "w": 308,
+   "h": 253,
+   "facing": "center",
+   "label": "开心・展翅",
+   "placeholder": false
+  },
+  "think": {
+   "src": "assets/pose-think.png",
+   "w": 194,
+   "h": 255,
+   "facing": "right",
+   "label": "单爪托腮思考",
+   "placeholder": false
+  }
+ },
+ "faces": {
+  "laugh": {
+   "src": "assets/face-laugh.png",
+   "label": "大笑"
+  },
+  "proud": {
+   "src": "assets/face-proud.png",
+   "label": "得意"
+  },
+  "surprised": {
+   "src": "assets/face-surprised.png",
+   "label": "惊讶"
+  },
+  "confused": {
+   "src": "assets/face-confused.png",
+   "label": "困惑"
+  },
+  "cheer": {
+   "src": "assets/face-cheer.png",
+   "label": "开心比赞"
+  },
+  "awkward": {
+   "src": "assets/face-awkward.png",
+   "label": "尴尬・冒汗"
+  }
+ },
+ "states": {
+  "normal": {
+   "label": "一般",
+   "pose": "front",
+   "face": null,
+   "note": "自然微笑，面向观众说话"
+  },
+  "happy": {
+   "label": "开心",
+   "pose": "happy",
+   "face": "laugh",
+   "note": "展开翅膀、自信兴奋"
+  },
+  "thinking": {
+   "label": "思考",
+   "pose": "think",
+   "face": null,
+   "note": "单爪托腮、挑眉推理"
+  },
+  "surprised": {
+   "label": "惊讶",
+   "pose": "front",
+   "face": "surprised",
+   "note": "睁大眼睛，发现意外知识",
+   "placeholderPose": true
+  },
+  "proud": {
+   "label": "得意",
+   "pose": "threequarter",
+   "face": "proud",
+   "note": "微微抬头、自信笑容",
+   "placeholderPose": true
+  },
+  "confused": {
+   "label": "困惑",
+   "pose": "side",
+   "face": "confused",
+   "note": "歪头或查看手腕平板",
+   "placeholderPose": true
+  },
+  "explain": {
+   "label": "解说",
+   "pose": "threequarter",
+   "face": null,
+   "note": "单手指向画面重点（暂以斜侧面面向内容代替）",
+   "placeholderPose": true
+  },
+  "analyze": {
+   "label": "分析",
+   "pose": "side",
+   "face": null,
+   "note": "操作手腕平板（暂以侧面露出平板代替）",
+   "placeholderPose": true
+  },
+  "encourage": {
+   "label": "鼓励",
+   "pose": "front",
+   "face": "cheer",
+   "note": "微笑、点头或肯定手势",
+   "placeholderPose": true
+  },
+  "dontknow": {
+   "label": "我也不知道",
+   "pose": "front",
+   "face": "awkward",
+   "note": "坦白说不知道，准备一起查",
+   "placeholderPose": true
+  },
+  "lookboard": {
+   "label": "转身看画面",
+   "pose": "back",
+   "face": null,
+   "note": "背对观众观察画面"
+  }
+ },
+ "positions": {
+  "left": {
+   "anchor": "left",
+   "inset": 0.02,
+   "size": 0.68,
+   "label": "左侧（内容在右）"
+  },
+  "right": {
+   "anchor": "right",
+   "inset": 0.02,
+   "size": 0.68,
+   "label": "右侧（内容在左）"
+  },
+  "center": {
+   "anchor": "center",
+   "inset": 0,
+   "size": 0.8,
+   "label": "中央（纯角色画面）"
+  },
+  "corner-br": {
+   "anchor": "right",
+   "inset": 0.015,
+   "size": 0.36,
+   "label": "右下角缩小（信息多时）"
+  },
+  "corner-bl": {
+   "anchor": "left",
+   "inset": 0.015,
+   "size": 0.36,
+   "label": "左下角缩小（信息多时）"
+  },
+  "off-left": {
+   "anchor": "left",
+   "inset": -0.6,
+   "size": 0.68,
+   "label": "左侧退场"
+  },
+  "off-right": {
+   "anchor": "right",
+   "inset": -0.6,
+   "size": 0.68,
+   "label": "右侧退场"
+  }
+ },
+ "lines": {
+  "catchphrase": "三、二、一，出发探索！",
+  "clue": "等等，这里好像藏著什么线索！",
+  "wonder": "你有没有想过，为什么会这样呢？",
+  "data": "根据我目前掌握的资料……",
+  "easy": "嘿嘿，这可难不倒我！",
+  "gotit": "原来如此！这下就说得通了。",
+  "dontknow": "这个嘛……我也不知道，一起查！",
+  "wrongok": "答错也没关系，新的发现往往就藏在错误里。",
+  "unlock": "今天又解锁了一个新的知识！"
+ },
+ "talk": {
+  "mike_front": [
+   "mike_front_m0",
+   "mike_front_m1",
+   "mike_front"
+  ],
+  "mike_tq": [
+   "mike_tq_m0",
+   "mike_tq_m1",
+   "mike_tq"
+  ],
+  "mike_think": [
+   "mike_think",
+   "mike_think_m1",
+   "mike_think_m2"
+  ]
+ },
+ "flap": [
+  "mike_front",
+  "mike_wing_1",
+  "mike_wing_2",
+  "mike_wing_3"
+ ],
+ "frames": {
+  "mike_front": {
+   "src": "frames/mike_front.webp"
+  },
+  "mike_tq": {
+   "src": "frames/mike_tq.webp"
+  },
+  "mike_think": {
+   "src": "frames/mike_think.webp"
+  },
+  "mike_happy": {
+   "src": "frames/mike_happy.webp"
+  },
+  "mike_front_m0": {
+   "src": "frames/mike_front_m0.webp",
+   "like": "mike_front"
+  },
+  "mike_front_m1": {
+   "src": "frames/mike_front_m1.webp",
+   "like": "mike_front"
+  },
+  "mike_tq_m0": {
+   "src": "frames/mike_tq_m0.webp",
+   "like": "mike_tq"
+  },
+  "mike_tq_m1": {
+   "src": "frames/mike_tq_m1.webp",
+   "like": "mike_tq"
+  },
+  "mike_think_m1": {
+   "src": "frames/mike_think_m1.webp",
+   "like": "mike_think"
+  },
+  "mike_think_m2": {
+   "src": "frames/mike_think_m2.webp",
+   "like": "mike_think"
+  },
+  "mike_wing_1": {
+   "src": "frames/mike_wing_1.webp",
+   "like": "mike_front",
+   "box": [
+    -17,
+    -6,
+    644,
+    914,
+    609,
+    900
+   ]
+  },
+  "mike_wing_2": {
+   "src": "frames/mike_wing_2.webp",
+   "like": "mike_front",
+   "box": [
+    -13,
+    -10,
+    650,
+    910,
+    609,
+    900
+   ]
+  },
+  "mike_wing_3": {
+   "src": "frames/mike_wing_3.webp",
+   "like": "mike_front",
+   "box": [
+    -60,
+    -135,
+    737,
+    1054,
+    609,
+    900
+   ]
+  }
+ },
+ "_说明_动作": "talk／flap 是米克讲话、拍翅的连续图（所有课共用）。图放在 frames/，写进 frames（src、like＝和哪张图同尺寸）后才会用到；没有图时播放器用暂代效果。"
+}

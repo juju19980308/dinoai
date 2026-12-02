@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>DINO百科520</title>
+<link rel="stylesheet" href="css/lesson.css">
+<link rel="stylesheet" href="css/player.css">
+</head>
+<body class="zhv">
+<div id="homebar"><a href="./" class="hb-back">⬅ 回百科首頁</a><span id="hbInfo"></span><a id="hbFull" class="hb-full" target="_blank" hidden>完整版網頁 ↗</a></div>
+<header><h1 id="hTitle">載入中…</h1><p id="hSub"></p></header>
+<div id="topbar"><nav id="tabs"></nav></div>
+<main>
+ <div id="bootErr" class="card" hidden></div>
+ <section id="t_video" class="on">
+  <div id="family" class="card" hidden>👨‍👩‍👧 這一課可以和爸媽一起看喔！</div>
+  <div class="card" style="padding:10px">
+   <div id="stageWrap"><div id="stage"></div><div id="sub"></div><button id="bFull" title="全螢幕">⛶</button><div id="fsBar" hidden><button id="fsPrev">⏮</button><button id="fsPlay">▶</button><button id="fsNext">⏭</button></div><div id="fsHint" hidden>📱 把手機轉成橫的，畫面會更大</div></div>
+   <div id="subBox"><div id="subTr" class="tz"></div></div>
+   <div id="vq"></div>
+   <div class="ctrls">
+    <button class="btn gray" id="bPrev">⏮</button>
+    <button class="btn" id="bPlay">▶</button>
+    <button class="btn gray" id="bNext">⏭</button>
+    <button class="btn o" id="bRe">🔁</button>
+    <button class="btn b" id="bSub">字幕：開</button>
+    <button class="btn b" id="bEn">英文：關</button>
+    <button class="btn" id="bMode" style="background:var(--p)">📺 連續播放</button>
+    <span class="speed" id="speed"></span>
+   </div>
+   <div id="segbar"></div>
+   <div id="segName"></div>
+  </div>
+ </section>
+ <section id="t_read"></section>
+ <section id="t_vocab"></section>
+ <section id="t_quiz"></section>
+ <section id="t_game"><div class="card" id="gbox"></div></section>
+ <section id="t_rec"></section>
+</main>
+<div id="pop"></div>
+<div id="vdet"></div>
+<div id="toast"></div>
+<script src="js/lang.js"></script>
+<script src="js/common.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/player.js"></script>
+</body>
+</html>
