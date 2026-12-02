@@ -418,13 +418,13 @@ function renderCards(sw) {
   el.innerHTML = `<div class="card row">${sw}<button class="btn" id="vAll">▶ 全部朗讀</button><button class="btn gray" id="vStop">⏹ 停止</button><span class="muted">共 ${ZH_CARDS.length} 張字卡，點卡片看說明和句子。</span></div>` +
     groups.map((g, gi) => `${g ? `<h3 class="cgh">${esc(g)}</h3>` : ''}<div class="vgrid">` + ZH_CARDS.map((v, i) => (v.g || 0) !== gi ? '' : `<div class="vc" id="vc${i}" data-i="${i}"><div class="vi">${vIcon(v)}</div><div class="vw zhw">${esc(v.w)}</div></div>`).join('') + `</div>`).join('');
   $$('.vc').forEach(c => c.onclick = () => cardDetail(+c.dataset.i));
-  $('#vAll').onclick = () => { const my = ++readTok; const st = i => { if (my !== readTok || i >= ZH_CARDS.length) { $$('.vc').forEach(x => x.classList.remove('cur')); return; } $$('.vc').forEach(x => x.classList.remove('cur')); const c = $('#vc' + i); c.classList.add('cur'); c.scrollIntoView({ block: 'center', behavior: 'smooth' }); sayZH(ZH_CARDS[i].w, .85, () => setTimeout(() => st(i + 1), 450)); }; st(0); };
-  $('#vStop').onclick = () => { readTok++; stopSpeak(); $$('.vc').forEach(x => x.classList.remove('cur')); };
+  $('#vAll').onclick = () => { const my = ++readTok; const st = i => { if (my !== readTok || i >= ZH_CARDS.length) { $$('.vc').forEach(x => x.classList.remove('cur')); if (my === readTok) $('#vdet').style.display = 'none'; return; } $$('.vc').forEach(x => x.classList.remove('cur')); const c = $('#vc' + i); c.classList.add('cur'); c.scrollIntoView({ block: 'center', behavior: 'smooth' }); cardDetail(i, true); sayZH(ZH_CARDS[i].w, .85, () => setTimeout(() => my === readTok && sayZH(ZH_CARDS[i].d, .95, () => setTimeout(() => st(i + 1), 700)), 300)); }; st(0); };
+  $('#vStop').onclick = () => { readTok++; stopSpeak(); $$('.vc').forEach(x => x.classList.remove('cur')); $('#vdet').style.display = 'none'; };
 }
-function cardDetail(i) {
-  const v = ZH_CARDS[i]; const el = $('#vdet'); readTok++; el.onclick = e => { if (e.target === el) { stopSpeak(); el.style.display = 'none'; } };
-  const all = () => sayZH(v.w, .85, () => setTimeout(() => sayZH(v.d, .95, () => setTimeout(() => v.ex && sayZH(v.ex, .95), 300)), 300)); all();
-  el.innerHTML = `<div class="card"><button class="btn gray sm" style="position:absolute;right:12px;top:12px" onclick="stopSpeak();$('#vdet').style.display='none'">✕</button>
+function cardDetail(i, silent) {
+  const v = ZH_CARDS[i]; const el = $('#vdet'); if (!silent) readTok++; el.onclick = e => { if (e.target === el) { readTok++; stopSpeak(); el.style.display = 'none'; } };
+  const all = () => sayZH(v.w, .85, () => setTimeout(() => sayZH(v.d, .95, () => setTimeout(() => v.ex && sayZH(v.ex, .95), 300)), 300)); if (!silent) all();
+  el.innerHTML = `<div class="card"><button class="btn gray sm" style="position:absolute;right:12px;top:12px" onclick="readTok++;stopSpeak();$('#vdet').style.display='none'">✕</button>
  <div class="vi">${vIcon(v)}</div><div class="row" style="justify-content:center"><span style="font-size:40px;font-weight:900;color:var(--g)">${esc(v.w)}</span>${spkBtn(v.w, 'zh')}</div>
  <div class="row" style="justify-content:center;margin:6px 0"><span style="font-size:20px">${esc(v.d)}</span>${spkBtn(v.d, 'zh')}</div>
  ${v.ex ? `<div class="fb ok"><div class="row"><b>📖 課文句子</b>${spkBtn(v.ex, 'zh')}</div><div style="font-size:21px;font-weight:700;line-height:1.6">${hlZH(v.ex)}</div></div>` : ''}
@@ -436,20 +436,20 @@ function renderVocabEn(sw) {
   el.innerHTML = `<div class="card row">${sw}<button class="btn" id="vAll">▶ 全部朗讀</button><button class="btn gray" id="vStop">⏹ 停止</button><span class="muted">共 ${VOCAB.length} 張字卡，點卡片看例句。</span></div>
  <div class="vgrid">${VOCAB.map((v, i) => `<div class="vc" id="vc${i}" data-i="${i}"><div class="vi">${vIcon(v)}</div><div class="vw zhw">${esc(v.zh || v.w)}</div><div class="vz">${esc(v.w || '')} <span class="muted">${esc(v.pos || '')}</span></div></div>`).join('')}</div>`;
   $$('.vc').forEach(c => c.onclick = () => vDetail(+c.dataset.i));
-  $('#vAll').onclick = () => { const my = ++readTok; const st = i => { if (my !== readTok || i >= VOCAB.length) { $$('.vc').forEach(x => x.classList.remove('cur')); return; } $$('.vc').forEach(x => x.classList.remove('cur')); const c = $('#vc' + i); c.classList.add('cur'); c.scrollIntoView({ block: 'center', behavior: 'smooth' }); sayZH(String(VOCAB[i].zh || '').split('；')[0], .9, () => setTimeout(() => VOCAB[i].w ? sayEN(VOCAB[i].w, .8, () => setTimeout(() => st(i + 1), 400)) : st(i + 1), 250)); }; st(0); };
-  $('#vStop').onclick = () => { readTok++; stopSpeak(); };
+  $('#vAll').onclick = () => { const my = ++readTok; const st = i => { if (my !== readTok || i >= VOCAB.length) { $$('.vc').forEach(x => x.classList.remove('cur')); if (my === readTok) $('#vdet').style.display = 'none'; return; } $$('.vc').forEach(x => x.classList.remove('cur')); const c = $('#vc' + i); c.classList.add('cur'); c.scrollIntoView({ block: 'center', behavior: 'smooth' }); vDetail(i, true); sayZH(String(VOCAB[i].zh || '').split('；')[0], .9, () => setTimeout(() => VOCAB[i].w ? sayEN(VOCAB[i].w, .8, () => setTimeout(() => st(i + 1), 400)) : st(i + 1), 250)); }; st(0); };
+  $('#vStop').onclick = () => { readTok++; stopSpeak(); $('#vdet').style.display = 'none'; };
 }
-function vDetail(i) {
+function vDetail(i, silent) {
   const v = VOCAB[i]; const el = $('#vdet'); const dz = DEF_ZH[v.w] || v.defZh || '';
-  sayZH(String(v.zh || '').split('；')[0], .9, () => v.w && sayEN(v.w, .85));
-  el.innerHTML = `<div class="card"><button class="btn gray sm" style="position:absolute;right:12px;top:12px" onclick="$('#vdet').style.display='none'">✕</button>
+  if (!silent) { readTok++; sayZH(String(v.zh || '').split('；')[0], .9, () => v.w && sayEN(v.w, .85)); }
+  el.innerHTML = `<div class="card"><button class="btn gray sm" style="position:absolute;right:12px;top:12px" onclick="readTok++;stopSpeak();$('#vdet').style.display='none'">✕</button>
  <div class="vi">${vIcon(v)}</div><div class="row" style="justify-content:center"><span style="font-size:40px;font-weight:900;color:var(--g)">${esc(v.zh)}</span>${spkBtn(String(v.zh || '').split('；')[0], 'zh')}</div>
  ${v.w ? `<div class="row" style="justify-content:center"><span style="font-size:26px;font-weight:800">${esc(v.w)}</span><span class="muted">${esc(v.pos || '')}</span>${spkBtn(v.w, 'en')}</div>` : ''}
  ${dz ? `<div class="row" style="justify-content:center;margin:6px 0"><span style="font-size:19px">${esc(dz)}</span>${spkBtn(dz, 'zh')}</div>` : ''}
  ${v.def ? `<div class="muted" style="text-align:center">${esc(v.def)}</div>` : ''}
  ${v.exZh || v.ex ? `<div class="fb ok"><div class="row"><b>📖 例句</b></div>${v.exZh ? `<div class="row"><span style="font-size:20px;font-weight:700">${hlZH(v.exZh)}</span>${spkBtn(v.exZh, 'zh')}</div>` : ''}${v.ex ? `<div class="row"><span class="muted">${esc(v.ex)}</span>${spkBtn(v.ex, 'en')}</div>` : ''}</div>` : ''}
  <div class="row" style="justify-content:space-between;margin-top:10px"><button class="btn gray sm" onclick="vDetail(${(i + VOCAB.length - 1) % VOCAB.length})">⬅ 上一張</button><button class="btn gray sm" onclick="vDetail(${(i + 1) % VOCAB.length})">下一張 ➡</button></div></div>`;
-  el.style.display = 'flex'; el.onclick = e => { if (e.target === el) el.style.display = 'none'; };
+  el.style.display = 'flex'; el.onclick = e => { if (e.target === el) { readTok++; stopSpeak(); el.style.display = 'none'; } };
 }
 
 // 英文版字卡：英文單字為主，中文（繁體）為輔
@@ -458,19 +458,19 @@ function renderVocabEnMain() {
   el.innerHTML = `<div class="card row"><button class="btn" id="vAll">▶ 全部朗讀</button><button class="btn gray" id="vStop">⏹ 停止</button><span class="muted">共 ${VOCAB.length} 張字卡，點卡片看例句。</span></div>
  <div class="vgrid">${VOCAB.map((v, i) => `<div class="vc" id="vc${i}" data-i="${i}"><div class="vi">${vIcon(v)}</div><div class="vw">${esc(v.w || '')}</div><div class="vz">${esc(String(v.zh || '').split('；')[0])}</div></div>`).join('')}</div>`;
   $$('.vc').forEach(c => c.onclick = () => vDetailEn(+c.dataset.i));
-  $('#vAll').onclick = () => { const my = ++readTok; const st = i => { if (my !== readTok || i >= VOCAB.length) { $$('.vc').forEach(x => x.classList.remove('cur')); return; } $$('.vc').forEach(x => x.classList.remove('cur')); const c = $('#vc' + i); c.classList.add('cur'); c.scrollIntoView({ block: 'center', behavior: 'smooth' }); sayEN(VOCAB[i].w, .8, () => setTimeout(() => st(i + 1), 450)); }; st(0); };
-  $('#vStop').onclick = () => { readTok++; stopSpeak(); $$('.vc').forEach(x => x.classList.remove('cur')); };
+  $('#vAll').onclick = () => { const my = ++readTok; const st = i => { if (my !== readTok || i >= VOCAB.length) { $$('.vc').forEach(x => x.classList.remove('cur')); if (my === readTok) $('#vdet').style.display = 'none'; return; } $$('.vc').forEach(x => x.classList.remove('cur')); const c = $('#vc' + i); c.classList.add('cur'); c.scrollIntoView({ block: 'center', behavior: 'smooth' }); vDetailEn(i, true); sayEN(VOCAB[i].w, .8, () => setTimeout(() => my === readTok && (VOCAB[i].def ? sayEN(VOCAB[i].def, .9, () => setTimeout(() => st(i + 1), 700)) : st(i + 1)), 300)); }; st(0); };
+  $('#vStop').onclick = () => { readTok++; stopSpeak(); $$('.vc').forEach(x => x.classList.remove('cur')); $('#vdet').style.display = 'none'; };
 }
-function vDetailEn(i) {
+function vDetailEn(i, silent) {
   const v = VOCAB[i]; const el = $('#vdet'); const zh = String(v.zh || '').split('；')[0];
-  readTok++; sayEN(v.w, .8, () => setTimeout(() => v.def && sayEN(v.def, .9, () => setTimeout(() => v.ex && sayEN(v.ex, .9), 300)), 300));
-  el.innerHTML = `<div class="card"><button class="btn gray sm" style="position:absolute;right:12px;top:12px" onclick="stopSpeak();$('#vdet').style.display='none'">✕</button>
+  if (!silent) { readTok++; sayEN(v.w, .8, () => setTimeout(() => v.def && sayEN(v.def, .9, () => setTimeout(() => v.ex && sayEN(v.ex, .9), 300)), 300)); }
+  el.innerHTML = `<div class="card"><button class="btn gray sm" style="position:absolute;right:12px;top:12px" onclick="readTok++;stopSpeak();$('#vdet').style.display='none'">✕</button>
  <div class="vi">${vIcon(v)}</div><div class="row" style="justify-content:center"><span style="font-size:40px;font-weight:900;color:var(--g)">${esc(v.w)}</span><span class="muted">${esc(v.pos || '')}</span>${spkBtn(v.w, 'en')}</div>
  ${v.def ? `<div class="row" style="justify-content:center;margin:6px 0"><span style="font-size:20px">${esc(v.def)}</span>${spkBtn(v.def, 'en')}</div>` : ''}
  ${zh ? `<div class="row" style="justify-content:center"><span style="font-size:24px;font-weight:800">${esc(zh)}</span>${spkBtn(zh, 'tw')}</div>` : ''}
  ${v.ex ? `<div class="fb ok"><div class="row"><b>📖 例句</b>${spkBtn(v.ex, 'en')}</div><div style="font-size:21px;font-weight:700;line-height:1.6">${hlZH(v.ex)}</div>${v.exZh ? `<div class="muted">${esc(v.exZh)}</div>` : ''}</div>` : ''}
  <div class="row" style="justify-content:space-between;margin-top:10px"><button class="btn gray sm" onclick="vDetailEn(${(i + VOCAB.length - 1) % VOCAB.length})">⬅ 上一張</button><button class="btn gray sm" onclick="vDetailEn(${(i + 1) % VOCAB.length})">下一張 ➡</button></div></div>`;
-  el.style.display = 'flex'; el.onclick = e => { if (e.target === el) { stopSpeak(); el.style.display = 'none'; } };
+  el.style.display = 'flex'; el.onclick = e => { if (e.target === el) { readTok++; stopSpeak(); el.style.display = 'none'; } };
 }
 
 // ================= 闖關測驗（QZ_ZH，沿用範本：隨機 10 關） =================

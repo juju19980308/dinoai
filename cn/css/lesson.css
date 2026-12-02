@@ -189,3 +189,6 @@ nav button .tzn{display:inline;font-size:.85em;margin:0 0 0 4px}
 .gconf{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:gcf 2.5s linear infinite;z-index:21}
 @keyframes gcf{to{transform:translateY(700px) rotate(540deg)}}
 @media(max-width:640px){#mgrid{grid-template-columns:repeat(3,1fr);gap:7px}}
+/* 字卡跳出来（点卡片、全部朗读时） */
+#vdet .card{animation:vpop .35s cubic-bezier(.3,1.5,.5,1)}
+@keyframes vpop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
