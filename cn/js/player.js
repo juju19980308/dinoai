@@ -189,7 +189,7 @@ function runStep(i) { const f = V.steps[i]; if (f) try { f(); } catch (e) { cons
 
 // ---- 讲到哪张图，哪张图放大（强调）：每一句新出现的图片会放大、发光，其他图稍微变淡 ----
 function focusable(e) {
-  if (!e || !e.classList) return false;
+  if (!e || !e.classList || e._nofocus) return false; // _nofocus：场景上有叠色条等，不放大
   if (e.classList.contains('lens')) return true;
   if (e.tagName !== 'IMG' || !e.classList.contains('sp')) return false;
   const k = e._k || ''; return !/^(mike_|bg_|strata_)/.test(k) && (e._w || 0) < 1100 && (e._h || 0) < 800;

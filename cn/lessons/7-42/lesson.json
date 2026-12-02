@@ -11,7 +11,7 @@
   "field": "自然科学与宇宙探索",
   "grade": "低年级（1-2）",
   "character": "米克 Mike（小盗龙）",
-  "home_sub": "跟著米克，看看恐龙骨头和三叶虫怎么变成石头！"
+  "home_sub": "跟着米克，看看恐龙骨头和三叶虫怎么变成石头！"
  },
  "DATA": [
   {
@@ -113,7 +113,7 @@
      "Layer upon layer, like a layer cake."
     ],
     [
-     "上面越来越重，压著下面。",
+     "上面越来越重，压着下面。",
      "The top got heavier and pressed down on the bottom."
     ],
     [
@@ -137,7 +137,7 @@
      "Water under the ground moves slowly."
     ],
     [
-     "水里溶著看不见的石头成分。",
+     "水里溶着看不见的石头成分。",
      "Invisible rock materials are dissolved in the water."
     ],
     [
@@ -356,7 +356,7 @@
     ]
    ],
    "e": [
-    "地底下的水带著看不见的石头成分，留在骨头的小洞里，骨头就变成化石。",
+    "地底下的水带着看不见的石头成分，留在骨头的小洞里，骨头就变成化石。",
     "Water brings rock materials into the holes, and the bones become fossils."
    ]
   },
@@ -499,7 +499,7 @@
     "软软的棉花"
    ],
    "a": 0,
-   "e": "上面越来越重，压著下面，下面的泥沙慢慢变成硬硬的石头。",
+   "e": "上面越来越重，压着下面，下面的泥沙慢慢变成硬硬的石头。",
    "tp": "一层一层叠起来",
    "img": "strata",
    "kind": "记忆"
@@ -527,7 +527,7 @@
     "叶子"
    ],
    "a": 0,
-   "e": "地底下的水溶著看不见的石头成分，留在骨头的小洞里，骨头就变成化石。",
+   "e": "地底下的水溶着看不见的石头成分，留在骨头的小洞里，骨头就变成化石。",
    "tp": "骨头变成石头",
    "img": "fossil_big",
    "kind": "记忆"
@@ -837,7 +837,7 @@
    "zh": "压",
    "img": "strata",
    "d": "用重重的力量往下推。",
-   "zex": "上面越来越重，压著下面。",
+   "zex": "上面越来越重，压着下面。",
    "def": "to push down hard",
    "ex": "The top layers press down.",
    "exZh": "上面的泥沙往下压。"
@@ -1155,7 +1155,7 @@
    "url": "https://australian.museum/learn/australia-over-time/fossils/how-do-fossils-form/"
   },
   {
-   "fact": "地下水带著溶解的矿物，渗进骨头的空隙，留下矿物结晶，骨头变成石头（矿化作用）；整个过程要几千年甚至几百万年。",
+   "fact": "地下水带着溶解的矿物，渗进骨头的空隙，留下矿物结晶，骨头变成石头（矿化作用）；整个过程要几千年甚至几百万年。",
    "where": "第4、5段",
    "source": "Natural History Museum (London) – How are fossils formed?",
    "url": "https://www.nhm.ac.uk/discover/how-are-fossils-formed.html"

@@ -39,7 +39,7 @@ body.pfs #stageWrap{position:fixed;inset:0;z-index:300;width:100vw;height:100vh;
 #fsHint{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:45;background:rgba(0,0,0,.6);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;white-space:nowrap}
 body.pfs #sub{bottom:76px}
 /* 講到哪張圖：放大＋發光，其他圖稍微變淡 */
-.sp.focus,.lens.focus{transition:opacity .6s,transform .6s,left .9s,top .9s,filter .5s,scale .45s cubic-bezier(.3,1.6,.5,1)!important;filter:drop-shadow(0 0 14px rgba(255,196,0,.95)) drop-shadow(0 0 4px #fff);z-index:11!important}
+.sp.focus,.lens.focus{transition:opacity .6s,transform .6s,left .9s,top .9s,filter .5s,scale .45s cubic-bezier(.3,1.6,.5,1)!important;filter:drop-shadow(0 0 14px rgba(255,196,0,.95)) drop-shadow(0 0 4px #fff)}
 .lens.focus{box-shadow:0 0 0 6px #ffb347,0 0 34px 10px rgba(255,200,0,.85)}
 .sp.dimmed:not(.focus),.lens.dimmed:not(.focus){filter:brightness(.82) saturate(.75)}
 .sp{transition:opacity .6s,transform .6s,left .9s,top .9s,filter .6s,scale .45s}

@@ -164,7 +164,7 @@ const SCENES = [
         show(t0, 300); show(d0, 1500); const l1 = tx(L('三葉蟲 先出現', 'Trilobites first'), 330, 640, 46, '#12406b');  show(l1, 500);
         const l2 = tx(L('恐龍 後來才出現', 'Dinosaurs later'), 950, 640, 46, '#12406b');  show(l2, 1700);
         const t = tx(L('時間', 'time'), 680, 700, 46, '#12406b');  show(t, 200); A = [bar, ar_, t0, d0, l1, l2, t]; },
-      () => { gA(A); show(big); const W = big._w, H = big._h, X = big._x - W / 2, Y = big._y - H / 2;
+      () => { gA(A); big._nofocus = true; show(big); const W = big._w, H = big._h, X = big._x - W / 2, Y = big._y - H / 2;
         const bands = [[.10, .38, '#4dabf7'], [.38, .62, '#ff922b'], [.62, .90, '#4dabf7']].map(([a, b, c], i) => { const e = el('div', 'band', { left: (X + a * W) + 'px', width: ((b - a) * W) + 'px', top: (Y + .16 * H) + 'px', height: (.70 * H) + 'px', background: c, opacity: 0 }); later(700 + i * 600, () => e.style.opacity = .4); return e; });
         const ns = [.24, .50, .76].map((a, i) => { const n = num(i + 1, X + a * W, Y + 10); show(n, 700 + i * 600); return n; });
         A = bands.concat(ns); mk(m, 'mike_front'); },
